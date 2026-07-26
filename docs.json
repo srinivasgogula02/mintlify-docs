@@ -101,8 +101,8 @@
     ]
   },
   "logo": {
-    "light": "/logo/jobing.png",
-    "dark": "/logo/jobing.png"
+    "light": "/logo/homepage-light.svg",
+    "dark": "/logo/homepage-dark.svg"
   },
   "navbar": {
     "links": [
