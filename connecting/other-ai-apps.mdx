@@ -1,0 +1,45 @@
+---
+title: "Connect another AI app"
+description: "Use Jobing AI with another app that supports remote MCP connectors."
+---
+
+Jobing can work with an AI app that supports remote MCP connectors and browser-based sign-in.
+
+The exact button names differ by app. Look for terms such as **Connectors**, **Apps**, **Tools**, **Integrations**, or **Add MCP server**.
+
+<Steps>
+  <Step title="Open the app's connector settings">
+    Find the place where the app lets you add a remote custom connector.
+  </Step>
+  <Step title="Add the Jobing link">
+    Name the connection **Jobing AI** and paste:
+
+    ```text
+    https://jobing.site/mcp
+    ```
+  </Step>
+  <Step title="Complete browser sign-in">
+    The app must let Jobing open a browser page so you can sign in and approve permissions.
+  </Step>
+  <Step title="Enable Jobing AI in a conversation">
+    Some apps require you to enable a connector separately for each chat.
+  </Step>
+  <Step title="Run a read-only test">
+    Ask the app to list your pages and forms without changing them.
+  </Step>
+</Steps>
+
+## Compatibility checklist
+
+The AI app should support:
+
+- remote MCP connections over HTTPS;
+- the Jobing browser sign-in and approval flow;
+- tool use from a conversation;
+- refreshing a connector when its tools change.
+
+<Warning>
+  A local-only MCP client that expects a command to run on your computer may not accept the Jobing URL. Use the client's remote connector option.
+</Warning>
+
+Compatibility depends on the AI app. If connection succeeds but tools never appear, check that Jobing AI is enabled in the current chat and then [refresh the connection](/connecting/refresh).

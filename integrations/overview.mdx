@@ -1,0 +1,59 @@
+---
+title: "Send responses to other tools"
+description: "Connect a form to notifications, spreadsheets, automation, CRM, storage, and analytics."
+---
+
+Each form can send new valid responses to supported tools in the background.
+
+Open a form from [Forms](https://jobing.site/dashboard/forms), then select **Integrations**.
+
+## Available integrations
+
+<Columns cols={2}>
+  <Card title="Notifications" icon="bell" href="/integrations/notifications">
+    Email, Slack, Lark Suite, and Telegram.
+  </Card>
+  <Card title="Data and automation" icon="arrows-rotate" href="/integrations/data-and-automation">
+    Webhook, Google Sheets, Airtable, Notion, and Zapier.
+  </Card>
+  <Card title="CRM and audiences" icon="address-book" href="/integrations/crm-and-audiences">
+    HubSpot and Mailchimp.
+  </Card>
+  <Card title="Files and analytics" icon="chart-line" href="/integrations/files-and-analytics">
+    Google Drive, Google Analytics, and Meta Pixel.
+  </Card>
+</Columns>
+
+## Connect an integration
+
+<Steps>
+  <Step title="Open the form">
+    Choose the form that should send responses.
+  </Step>
+  <Step title="Open Integrations">
+    Select a provider from the grid.
+  </Step>
+  <Step title="Enter the connection details">
+    Use credentials created for that provider. Never send them through an AI chat.
+  </Step>
+  <Step title="Connect">
+    Save the integration, then submit a realistic test response.
+  </Step>
+  <Step title="Check delivery health">
+    Review the last success, pending deliveries, and items that need attention.
+  </Step>
+</Steps>
+
+## Delivery behavior
+
+- Integrations receive new valid responses after they are connected.
+- Jobing retries temporary delivery failures.
+- You can pause and resume an integration.
+- Removing an integration stops future deliveries to it.
+- Existing responses are not automatically copied when you add a new connection.
+
+<Warning>
+  Enabling an integration shares new form answers with that provider. Make sure your privacy notice and consent cover that use.
+</Warning>
+
+Credentials are encrypted. Jobing does not return them to the browser or connected AI after saving.

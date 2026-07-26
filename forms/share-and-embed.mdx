@@ -1,0 +1,64 @@
+---
+title: "Share or add a form to a website"
+description: "Use the hosted form link or connect a native HTML or React form to Jobing."
+---
+
+Open a published form, then select **Share**.
+
+## Share the hosted form
+
+Copy **Live form URL** and send it by email, message, social post, or button.
+
+The hosted form uses the design and behavior settings from the form editor.
+
+## Keep your website design
+
+The Share page provides:
+
+- the form endpoint;
+- a plain HTML example;
+- a React example.
+
+Your website can change every visible part. Keep:
+
+- the form `action` address;
+- the `POST` method;
+- `multipart/form-data` when files may be uploaded;
+- input names that match Jobing question response names.
+
+```html
+<form method="POST" enctype="multipart/form-data"
+  action="YOUR_JOBING_FORM_URL">
+  <label>
+    Work email
+    <input name="email" type="email" required>
+  </label>
+  <button type="submit">Request a consultation</button>
+</form>
+```
+
+## Ask your connected AI
+
+> Add my published consultation form to the contact section of my existing page. Use native HTML, not an iframe. Match the page's colors, type, spacing, and button style. Preserve every form input name and the Jobing action address.
+
+## Test the complete flow
+
+<Steps>
+  <Step title="Open the public page">
+    Do not rely only on an editor preview.
+  </Step>
+  <Step title="Submit realistic test data">
+    Test required questions, choices, validation, and uploads.
+  </Step>
+  <Step title="Confirm the success step">
+    Check the message or redirect.
+  </Step>
+  <Step title="Open the response inbox">
+    Verify the answers arrived under the correct form.
+  </Step>
+  <Step title="Check integrations">
+    Confirm connected destinations received the response.
+  </Step>
+</Steps>
+
+See [troubleshooting](/help/troubleshooting#form-submission-problems) if the website form cannot submit.

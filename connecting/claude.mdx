@@ -1,0 +1,42 @@
+---
+title: "Connect Jobing AI to Claude"
+description: "Add Jobing AI as a custom connector in Claude."
+---
+
+Your Claude account or workspace must support custom connectors.
+
+<Steps>
+  <Step title="Open Connectors">
+    Open [Claude Connectors](https://claude.ai/customize/connectors).
+  </Step>
+  <Step title="Add a custom connector">
+    Select the **+** beside the Connectors heading, then select **Add custom connector**.
+
+    If the button is missing, ask your Claude workspace administrator to allow custom connectors.
+  </Step>
+  <Step title="Add Jobing AI">
+    Enter **Jobing AI** as the name. Paste:
+
+    ```text
+    https://jobing.site/mcp
+    ```
+  </Step>
+  <Step title="Sign in and allow access">
+    Save the connector. Sign in to Jobing, review the requested permissions, and select **Allow access**.
+  </Step>
+  <Step title="Enable Jobing AI in a chat">
+    Choose Jobing AI from the connector menu before sending your prompt.
+  </Step>
+</Steps>
+
+## First test
+
+> Use Jobing AI and explain what you can create and manage for me. Do not make changes yet.
+
+## Refresh the connector
+
+Return to [Claude Connectors](https://claude.ai/customize/connectors), open Jobing AI, and refresh or update its tools. Start a new chat afterward.
+
+<Tip>
+  If Claude says Jobing lacks a permission, reconnect it and approve the missing ability. Your existing pages, forms, and responses stay in your Jobing account.
+</Tip>

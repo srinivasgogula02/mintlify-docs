@@ -1,0 +1,54 @@
+---
+title: "Connect Jobing AI"
+description: "Add one Jobing link to your AI app and approve the abilities you want it to use."
+---
+
+Your MCP link is:
+
+```text
+https://jobing.site/mcp
+```
+
+Think of this as the address your AI app uses to reach your Jobing tools. You add it once, sign in to Jobing, and approve access.
+
+## Choose your AI app
+
+<Columns cols={2}>
+  <Card title="Connect ChatGPT" icon="message" href="/connecting/chatgpt">
+    Add Jobing AI as an app from ChatGPT settings.
+  </Card>
+  <Card title="Connect Claude" icon="sparkles" href="/connecting/claude">
+    Add Jobing AI as a custom connector in Claude.
+  </Card>
+</Columns>
+
+If you use another AI app, read [connect another AI app](/connecting/other-ai-apps).
+
+## What happens during connection
+
+<Steps>
+  <Step title="Your AI app opens Jobing">
+    The connection process sends you to Jobing to sign in.
+  </Step>
+  <Step title="Jobing shows the requested abilities">
+    You can read what the connection may create, read, publish, or organize.
+  </Step>
+  <Step title="You allow or deny access">
+    Nothing is connected until you approve it.
+  </Step>
+  <Step title="Your AI app loads Jobing tools">
+    Enable Jobing AI in a chat before asking it to use your account.
+  </Step>
+</Steps>
+
+<Info>
+  An AI app may describe a remote connector as an app, tool, integration, or custom connector. The Jobing link is the same.
+</Info>
+
+## Test the connection
+
+Send this prompt:
+
+> Use Jobing AI. Tell me which Jobing abilities are available in this chat. Do not create, edit, publish, or delete anything.
+
+If an ability is missing, [refresh the connection](/connecting/refresh) or reconnect and approve the required permission.

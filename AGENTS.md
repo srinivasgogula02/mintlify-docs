@@ -1,33 +1,37 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> For Mintlify product knowledge (components, configuration, writing standards),
-> install the Mintlify skill: `npx skills add https://mintlify.com/docs`
-
 # Documentation project instructions
 
 ## About this project
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
+- This is the user documentation for Jobing AI, built on Mintlify
 - Pages are MDX files with YAML frontmatter
 - Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+- The audience includes people with no coding or MCP knowledge
+- Explain the outcome before introducing product vocabulary
 
 ## Terminology
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- Use "Jobing AI" for the product and connector
+- Use "connected AI" for ChatGPT, Claude, or another compatible AI app
+- Use "page" for a published Jobing web page
+- Use "form" for a Jobing form and "response" for a visitor submission
+- Use "draft" for a private form version and "published" for a live form
+- Introduce "MCP link" as the one link copied into an AI app
+- Use "response inbox" instead of database
 
 ## Style preferences
 
-{/* Add any project-specific style rules below */}
-
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
+- Use active voice and second person
+- Keep sentences concise and use one idea per sentence
 - Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
+- Bold UI controls
+- Use code formatting for URLs, commands, paths, and code references
+- Explain unfamiliar terms immediately
+- Use practical examples and copyable prompts
+- Avoid hype, filler, emoji, and em dashes
 
 ## Content boundaries
 
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+- Document customer-facing pages, forms, responses, integrations, plans, permissions, and troubleshooting
+- Do not document internal admin tools, infrastructure, provider secrets, monitoring, or database implementation
+- Never publish real credentials, customer data, prompts, form responses, or private URLs
+- State current limitations honestly

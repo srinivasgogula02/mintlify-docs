@@ -1,0 +1,55 @@
+---
+title: "Add a working form to a page"
+description: "Use a native Jobing form so the page keeps its own design and responses arrive in your inbox."
+---
+
+Jobing forms can sit directly inside your page. They do not need a generic iframe.
+
+Your page controls the labels, layout, colors, fonts, spacing, and button. Jobing receives and stores the answers.
+
+## Ask your AI to create both
+
+> Create a form draft for consultation requests. Ask for name, email, company, budget range, preferred start date, and project details. Then create a matching marketing page. After I review the draft, publish the form and place its native HTML directly in the page. Do not use an iframe.
+
+## The correct order
+
+<Steps>
+  <Step title="Create the form draft">
+    Review the questions before the form becomes public.
+  </Step>
+  <Step title="Publish the form">
+    Publishing creates the live submission address and native form code.
+  </Step>
+  <Step title="Place the form inside the page">
+    Keep the returned action address and question names. Customize the surrounding HTML and CSS.
+  </Step>
+  <Step title="Publish the page">
+    Open the live page and submit a test response.
+  </Step>
+  <Step title="Check the inbox">
+    Confirm that the response appears in the correct form.
+  </Step>
+</Steps>
+
+## Why field names matter
+
+Each input has a name that matches a question in Jobing. For example:
+
+```html
+<form method="POST" enctype="multipart/form-data"
+  action="YOUR_JOBING_FORM_URL">
+  <label>
+    Email
+    <input name="email" type="email" required>
+  </label>
+  <button type="submit">Send request</button>
+</form>
+```
+
+You can change the visible label and styling. Keep the `action` address and each input's `name`.
+
+<Warning>
+  Do not paste a private integration credential into page code or an AI conversation.
+</Warning>
+
+See [share and embed a form](/forms/share-and-embed) for hosted links, plain HTML, React, redirects, and website restrictions.

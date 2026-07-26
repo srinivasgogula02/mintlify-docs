@@ -1,37 +1,104 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "Jobing AI",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#496000",
+    "light": "#A7E600",
+    "dark": "#5B7900"
   },
   "favicon": "/favicon.svg",
   "navigation": {
     "pages": [
       {
-        "group": "Getting Started",
+        "group": "Start here",
         "pages": [
           "index",
-          "quickstart"
+          "quickstart",
+          "getting-started/what-is-jobing",
+          "getting-started/dashboard-tour",
+          "getting-started/public-notes"
+        ]
+      },
+      {
+        "group": "Connect your AI",
+        "pages": [
+          "connecting/overview",
+          "connecting/chatgpt",
+          "connecting/claude",
+          "connecting/other-ai-apps",
+          "connecting/refresh",
+          "connecting/permissions"
+        ]
+      },
+      {
+        "group": "Pages",
+        "pages": [
+          "pages/overview",
+          "pages/create",
+          "pages/manage",
+          "pages/add-a-form"
+        ]
+      },
+      {
+        "group": "Forms",
+        "pages": [
+          "forms/overview",
+          "forms/create-and-publish",
+          "forms/form-builder",
+          "forms/question-types",
+          "forms/logic-and-behavior",
+          "forms/design-and-success",
+          "forms/share-and-embed",
+          "forms/file-uploads"
+        ]
+      },
+      {
+        "group": "Responses",
+        "pages": [
+          "responses/overview",
+          "responses/organize-and-export",
+          "responses/analyze-with-ai"
+        ]
+      },
+      {
+        "group": "Integrations",
+        "pages": [
+          "integrations/overview",
+          "integrations/notifications",
+          "integrations/data-and-automation",
+          "integrations/crm-and-audiences",
+          "integrations/files-and-analytics"
+        ]
+      },
+      {
+        "group": "Account and plans",
+        "pages": [
+          "account/plans-and-billing",
+          "account/connected-apps",
+          "account/privacy-and-security"
+        ]
+      },
+      {
+        "group": "Use-case guides",
+        "pages": [
+          "recipes/prompt-library",
+          "recipes/lead-generation",
+          "recipes/hiring",
+          "recipes/feedback-and-research",
+          "recipes/events-and-waitlists"
+        ]
+      },
+      {
+        "group": "Help",
+        "pages": [
+          "help/troubleshooting",
+          "help/faq",
+          "help/glossary",
+          "help/send-feedback"
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
@@ -40,14 +107,18 @@
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "label": "Pricing",
+        "href": "https://jobing.site/pricing"
+      },
+      {
+        "label": "Feedback",
+        "href": "https://jobing.site/feedback"
       }
     ],
     "primary": {
       "type": "button",
       "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "href": "https://jobing.site/dashboard"
     }
   },
   "contextual": {
@@ -56,17 +127,12 @@
       "view",
       "chatgpt",
       "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "perplexity"
     ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "github": "https://github.com/srinivasgogula02/jobing"
     }
   }
 }

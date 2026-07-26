@@ -1,0 +1,49 @@
+---
+title: "Understand connector permissions"
+description: "Learn what each Jobing AI permission allows and how to remove access."
+---
+
+Jobing separates permissions by task. Creating a form does not automatically give the AI permission to read customer responses.
+
+## Available permissions
+
+| Permission shown | What it allows |
+| --- | --- |
+| Create notes | Publish a public text note in your Jobing account |
+| View pages | See your page names, current HTML, public links, and update times |
+| Deploy pages | Publish new public pages |
+| Manage pages | Edit or permanently delete a page after you ask |
+| View form definitions | See form names, questions, status, and public links without responses |
+| Create and edit forms | Create forms and edit unpublished drafts |
+| Publish forms | Make a draft live or publish a new revision |
+| View form responses | Search submitted answers and see file metadata, not file contents |
+| Organize form responses | Move responses between inbox, spam, and archive |
+| Send product feedback | Send a short report only after you confirm |
+
+## What the connector cannot see
+
+- private integration credentials;
+- payment card details;
+- another user's workspace;
+- uploaded file contents;
+- responses when response permission is not approved.
+
+## Remove access
+
+<Steps>
+  <Step title="Open connected apps">
+    Go to [jobing.site/connector/manage](https://jobing.site/connector/manage).
+  </Step>
+  <Step title="Find the connection">
+    Check the AI app and the approved abilities.
+  </Step>
+  <Step title="Disconnect it">
+    Confirm that you want to remove that app's access.
+  </Step>
+</Steps>
+
+<Warning>
+  Disconnecting stops future connector access. It does not unpublish pages or forms that are already live.
+</Warning>
+
+Read [privacy and security](/account/privacy-and-security) for information about data ownership, public links, and form safety.
