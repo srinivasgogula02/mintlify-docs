@@ -101,8 +101,8 @@
     ]
   },
   "logo": {
-    "light": "/logo/homepage-light.svg",
-    "dark": "/logo/homepage-dark.svg"
+    "light": "/logo/homepage-light.png",
+    "dark": "/logo/homepage-dark.png"
   },
   "navbar": {
     "links": [

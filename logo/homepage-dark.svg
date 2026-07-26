@@ -1,9 +1,0 @@
-<svg width="135" height="36" viewBox="0 0 135 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jobing AI">
-  <defs>
-    <clipPath id="jobing-icon-dark">
-      <rect width="36" height="36" rx="10"/>
-    </clipPath>
-  </defs>
-  <image href="jobing.png" width="36" height="36" clip-path="url(#jobing-icon-dark)" preserveAspectRatio="xMidYMid slice"/>
-  <text x="47" y="23.5" fill="#F2F4F7" font-family="Geist, Arial, sans-serif" font-size="16" font-weight="760" letter-spacing="-0.4">Jobing AI</text>
-</svg>
