@@ -37,6 +37,10 @@
           "pages/overview",
           "pages/create",
           "pages/manage",
+          "pages/custom-domains",
+          "pages/custom-domain-providers",
+          "pages/custom-domain-addresses",
+          "pages/custom-domain-troubleshooting",
           "pages/add-a-form"
         ]
       },
